@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Cite this audit and the source papers for any reported detection scores you reuse."
+type: dataset
+title: "Small-object detection on MS COCO: when does higher overall AP hide a decline?"
+authors:
+  - name: "stamatiskantiloros-sk"
+repository-code: "https://github.com/stamatiskantiloros-sk/coco-small-object-detection-audit"
+url: "https://github.com/stamatiskantiloros-sk/coco-small-object-detection-audit"
+date-released: "2026-12-26"
+abstract: >-
+  An audit of 124 reported detector rows across seven COCO val2017 tables.
+  Includes a frozen prediction, 400 within-table comparisons from four
+  held-out papers, and code for reproducing the audit from the reported scores.
+keywords:
+  - object detection
+  - small objects
+  - MS COCO
+  - average precision
+  - DETR
+  - YOLO
+  - reproducible research
